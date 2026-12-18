@@ -1,0 +1,50 @@
+# Snowline Valley
+
+An arcade snowboarding game for Mac. Race from the summit against eight riders, throw grabs and spins in the park, explore the valley on a board, a snowmobile or an SUV, and duel a friend by passing the keyboard.
+
+![The start line of First Light](FirstLight.png)
+
+## Download
+
+**[Download Snowline Valley 1.5.1 for Mac](https://github.com/maloqab/snowline-valley/releases/latest/download/Snowline-Valley-1.5.1-mac-arm64.zip)** (987 MB)
+
+You need:
+
+- a Mac with Apple silicon (M1 or newer). It does not run on Intel Macs or on Windows.
+- macOS 14 or newer
+- about 1.5 GB of free space
+
+## Install
+
+1. Open the downloaded zip. Safari unzips it for you.
+2. Drag **Snowline Valley** into your Applications folder.
+3. Double-click it. The first time, macOS asks whether to open an app downloaded from the internet. Click **Open**.
+
+The app is signed and notarised by Apple, so it opens without changing any security settings.
+
+## Play
+
+Choose **Play** to drop into the first race. **Mountain** opens the World Tour, Free Ride and Events. To learn the moves, open **Mountain → Free Ride → Ride School**.
+
+| Key | Action |
+|---|---|
+| W / S | Push / brake |
+| A / D | Turn |
+| Space | Jump. Steer in the air to spin. |
+| Q / E | Hold in the air for a grab |
+| Left Shift | Ride faster |
+| F | Shoulder check in a race |
+| M | Map |
+| V | Photo mode |
+| P / R | Pause / restart |
+| Command-Q | Quit |
+
+A gamepad works too: left stick to steer, triggers to accelerate and brake, the bottom face button to jump and the shoulder buttons for grabs.
+
+For a two-rider duel, open **Mountain → Events**, pick a race and press **F**. One rider sets a mark, then passes the keyboard, and the second rider chases a replay of that run.
+
+## Credits
+
+Snowline Valley uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+Snow, rock, road and sky textures come from [Poly Haven](https://polyhaven.com) (CC0). Radio voices, music and sound effects were generated with ElevenLabs.
