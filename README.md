@@ -41,7 +41,7 @@ Choose **Play** to drop into the first race. **Mountain** opens the World Tour, 
 
 A gamepad works too: left stick to steer, triggers to accelerate and brake, the bottom face button to jump and the shoulder buttons for grabs.
 
-For a two-rider duel, open **Mountain → Events**, pick a race and press **F**. One rider sets a mark, then passes the keyboard, and the second rider chases a replay of that run.
+For a two-rider duel, open **Mountain → Events**, highlight First Light, Switchback, Dynamo Run, Last Bell, Northlight or Big Air, and press **F** (or **X** on a controller). Rider 1 sets a mark, then passes the keyboard or controller, and Rider 2 chases a replay of that run.
 
 ## Credits
 
