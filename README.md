@@ -12,7 +12,7 @@ An arcade snowboarding game for Mac. Race from the summit against eight riders, 
 
 ## Download
 
-**[Download Snowline Valley 1.5.1 for Mac](https://github.com/maloqab/snowline-valley/releases/latest/download/Snowline-Valley-1.5.1-mac-arm64.zip)** (987 MB)
+**[Download Snowline Valley 1.6.0 for Mac](https://github.com/maloqab/snowline-valley/releases/latest/download/Snowline-Valley-1.6.0-mac-arm64.zip)** (950 MB)
 
 You need:
 
@@ -37,15 +37,17 @@ Choose **Play** to drop into the first race. **Mountain** opens the World Tour, 
 | W / S | Push / brake |
 | A / D | Turn |
 | Space | Jump. Steer in the air to spin. |
-| Q / E | Hold in the air for a grab |
+| Q / E | Tap or hold in the air for a grab (Trick Assist is on by default) |
 | Left Shift | Ride faster |
+| Backspace | Rewind (tap or hold, Forza-style) |
 | F | Shoulder check in a race |
+| 4 / G | Dismount on foot / get into any parked SUV or snowmobile |
 | M | Map |
 | V | Photo mode |
 | P / R | Pause / restart |
 | Command-Q | Quit |
 
-A gamepad works too: left stick to steer, triggers to accelerate and brake, the bottom face button to jump and the shoulder buttons for grabs.
+A gamepad works too: left stick to steer, triggers to accelerate and brake, the bottom face button to jump, shoulder buttons for grabs, and Y / Triangle to rewind.
 
 For a two-rider duel, open **Mountain → Events**, highlight First Light, Switchback, Dynamo Run, Last Bell, Northlight or Big Air, and press **F** (or **X** on a controller). Rider 1 sets a mark, then passes the keyboard or controller, and Rider 2 chases a replay of that run.
 
