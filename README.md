@@ -2,7 +2,13 @@
 
 An arcade snowboarding game for Mac. Race from the summit against eight riders, throw grabs and spins in the park, explore the valley on a board, a snowmobile or an SUV, and duel a friend by passing the keyboard.
 
-![The start line of First Light](FirstLight.png)
+![A method grab under the aurora at Northlight](shots/aurora-method.jpg)
+
+| | |
+|---|---|
+| ![A grab above the city lights](shots/aurora-city.jpg) | ![A method grab at sunset](shots/alpenglow-grab.jpg) |
+| ![Carving through the Switchback at dusk](shots/carve.jpg) | ![The Switchback finish gate above the village](shots/finish-gate.jpg) |
+| ![Bellhaven village at dusk](shots/village.jpg) | ![The start of the First Light race](shots/race.png) |
 
 ## Download
 
